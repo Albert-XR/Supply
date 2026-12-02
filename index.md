@@ -5,6 +5,22 @@ description: "Factory-direct cutlery manufacturer in Guangdong, China since 2014
 ---
 
 <style>
+/* 首页顶部整幅 banner：原图等比完整显示，不裁切、不拉伸 */
+.home-banner {
+  margin: 0 -20px 0 -20px;         /* 突破 .container 的 padding，与 .hero 左边缘对齐 */
+  width: calc(100% + 40px);
+  position: relative;
+  left: -20px;
+  box-sizing: border-box;
+  line-height: 0;
+}
+.home-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;                 /* 覆盖页面级 img{max-width:100%} */
+}
+
 /* 基础样式 */
 .hero {
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
@@ -270,6 +286,19 @@ img { max-width: 100%; height: auto; }
   ]
 }
 </script>
+
+<!-- 首页整幅 banner：直接使用阿里官方原图，等比自适应、不裁切 -->
+<div class="home-banner">
+  <img src="/assets/images/home/home-banner-alibaba-1200.jpg"
+       srcset="/assets/images/home/home-banner-alibaba-640.jpg 640w,
+               /assets/images/home/home-banner-alibaba-1200.jpg 1200w,
+               /assets/images/home/home-banner-alibaba-1600.jpg 1600w,
+               /assets/images/home/home-banner-alibaba.jpg 2155w"
+       sizes="100vw"
+       width="2155" height="730"
+       alt="DINGYONG stainless steel cutlery and flatware gift sets, gold silver and shell designs on display"
+       fetchpriority="high" decoding="async">
+</div>
 
 <!-- 首屏横幅 -->
 <div class="hero">
