@@ -7,7 +7,7 @@ description: "Factory-direct cutlery manufacturer in Guangdong, China since 2014
 <style>
 /* 首页顶部整幅 banner：原图等比完整显示，不裁切、不拉伸 */
 .home-banner {
-  margin: 0 -20px 0 -20px;         /* 突破 .container 的 padding，与 .hero 左边缘对齐 */
+  margin: 0 -20px 0 -20px;         /* 突破 .container 的 padding，形成通栏 */
   width: calc(100% + 40px);
   position: relative;
   left: -20px;
@@ -21,66 +21,7 @@ description: "Factory-direct cutlery manufacturer in Guangdong, China since 2014
   max-width: none;                 /* 覆盖页面级 img{max-width:100%} */
 }
 
-/* 基础样式 */
-.hero {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-  color: white;
-  padding: 60px 20px;
-  text-align: center;
-  margin: 0 -20px 30px -20px;    /* 突破 .container 的 padding */
-  width: calc(100% + 40px);       /* 补偿负 margin */
-  position: relative;
-  left: -20px;                    /* 对齐 */
-  box-sizing: border-box;
-}
-/* 大屏幕：一行显示 */
-.hero h1 {
-  font-size: clamp(1.0em, 2.2vw, 1.6em);  /* 自适应字体大小 */
-  margin-bottom: 15px;
-  white-space: nowrap;                      /* 强制不换行 */
-  overflow: hidden;
-  text-overflow: ellipsis;          /* 如果还是超出，显示省略号 */
-}
-/* 中等屏幕：缩小字体 */
-@media (max-width: 1024px) {
-  .hero h1 {
-    font-size: 1.3em;
-  }
-}
-/* 小屏幕：允许换行 */
-@media (max-width: 768px) {
-  .hero h1 {
-    font-size: 1.1em;
-    white-space: normal;    /* 允许换行 */
-    word-break: keep-all;   /* 保持单词完整 */
-    overflow: visible;
-  }
-}
-.hero-subtitle { font-size: 1.1em; opacity: 0.9; margin-bottom: 20px; }
-.hero-badges { margin: 20px 0; }
-.hero-badges span {
-  background: rgba(255,255,255,0.15);
-  padding: 6px 14px;
-  border-radius: 20px;
-  margin: 0 5px;
-  font-size: 0.85em;
-  display: inline-block;
-  margin-bottom: 8px;
-}
-.cta-button {
-  display: inline-block;
-  background: #e94560;
-  color: white;
-  padding: 12px 28px;
-  border-radius: 6px;
-  text-decoration: none;
-  margin: 8px;
-  font-weight: bold;
-}
-.cta-button.secondary {
-  background: transparent;
-  border: 2px solid white;
-}
+/* 首屏主视觉：阿里官方原图（.home-banner）单独呈现，不再叠加文字 hero 区块 */
 
 .stats-bar {
   display: grid;
@@ -288,6 +229,7 @@ img { max-width: 100%; height: auto; }
 </script>
 
 <!-- 首页整幅 banner：直接使用阿里官方原图，等比自适应、不裁切 -->
+<h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Stainless Steel Cutlery Manufacturer &amp; OEM/ODM Supplier</h1>
 <div class="home-banner">
   <img src="/assets/images/home/home-banner-alibaba-1200.jpg"
        srcset="/assets/images/home/home-banner-alibaba-640.jpg 640w,
@@ -298,19 +240,6 @@ img { max-width: 100%; height: auto; }
        width="2155" height="730"
        alt="DINGYONG stainless steel cutlery and flatware gift sets, gold silver and shell designs on display"
        fetchpriority="high" decoding="async">
-</div>
-
-<!-- 首屏横幅 -->
-<div class="hero">
-  <h1>JIEYANG DINGYONG HARDWARE & PLASTIC PRODUCTS CO., LTD</h1>
-  <p class="hero-subtitle">Your Strategic Partner for OEM/ODM Cutlery Solutions</p>
-  <div class="hero-badges">
-    <span>✓ Pre-shipment QC on Every Order</span>
-    <span>✓ Third-party Testing on Request</span>
-    <span>✓ 12+ Years Export Experience</span>
-  </div>
-  <a href="/products" class="cta-button">Browse Products</a>
-  <a href="/contact" class="cta-button secondary">Request Quote</a>
 </div>
 
 <!-- 核心数据 -->
