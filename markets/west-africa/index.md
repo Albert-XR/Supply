@@ -2,7 +2,7 @@
 layout: page
 title: Stainless Steel Cutlery Supplier for Ghana, Mali & West Africa
 permalink: /markets/west-africa/
-description: "Factory-direct stainless steel cutlery manufacturer — 10M+ pieces monthly output — supplying importers and wholesalers in Ghana, Mali, Togo and across West Africa. Cutlery sets and gift sets with OEM/ODM custom logo and packaging, shipped from China."
+description: "Factory-direct since 2014, 10M+ pieces/month. 24-piece cutlery sets, flatware & gift boxes for importers in Ghana, Mali, Togo & West Africa. Request a quote or samples — OEM/ODM logo and packaging."
 ---
 
 <div class="market-page">
